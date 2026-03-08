@@ -1,0 +1,5 @@
+reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings" /v FlightSettingsMaxPauseDays /t 
+reg_dword /d 3000 /f
+
+
+https://youtu.be/GbhI1I6clTA?si=z8wSTDYC2CIDJJba

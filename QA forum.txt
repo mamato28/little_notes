@@ -1,0 +1,14 @@
+stars for TR
+scope範圍 , timeline時程 , approach方法 , resource資源 , success criteria標準
+			when to start
+					
+					
+checklist can do with the 心智圖
+
+動詞+對象(報告 文件 會議紀錄)+要求(期望是怎樣)
+
+測試左移
+
+Qase > ChatGPT ?
+
+Grafana 快速獲取零碎資料 dashboard

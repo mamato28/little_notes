@@ -1,0 +1,8 @@
+open cmd
+cd to your file
+magick -size 8000x8000 plasma:fractal -quality 95 abc.jpg
+
+#size can be select to 1 digit
+#plasma:fractal is to make the file larger
+#quality can be select from 1 to 100, will influence the file size
+#name of the file can be edit
